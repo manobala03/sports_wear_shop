@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Mano Sports Wear</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo">Mano <span>Sports Wear</span></a>
+        <nav><a href="index.html">Home</a><a href="about.html">About</a><a href="products.html">Products</a><a href="contact.html" class="active">Contact</a></nav>
+    </header>
+
+    <main>
+        <section class="title-band">
+            <h1>Contact Us</h1>
+            <p>Send your enquiry</p>
+        </section>
+
+        <section class="section split top">
+            <div>
+                <h2>Visit or Call</h2>
+                <p><b>Address:</b><br>Bangolore , Electronic City</p>
+                <p><b>Phone:</b><br>1234567890</p>
+            </div>
+            <form id="orderForm">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="phone">Phone</label>
+                <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" title="Enter 10 digits" required>
+
+                <label for="product">Product</label>
+                <select id="product" name="product">
+                    <option>Sports Jersey</option>
+                    <option>Sports T-Shirt</option>
+                    <option>Track Pant</option>
+                    <option>Sports Shorts</option>
+                </select>
+
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="4" placeholder="Size, quantity and other details"></textarea>
+
+                <button type="submit" class="btn">Submit</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <div>
+            <h3>Mano Sports Wear</h3>
+            <p>Sports clothing for everyone</p>
+        </div>
+        <div>
+            <h3>Address</h3>
+            <p>Bangolore <br> Electronic City</p>
+        </div>
+        <div>
+            <h3>Phone</h3>
+            <p>1234567890</p>
+        </div>
+        <p class="copy">&copy; 2026 Mano Sports Wear</p>
+    </footer>
+</body>
+</html>
